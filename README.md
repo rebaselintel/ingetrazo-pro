@@ -1,6 +1,6 @@
 ![IngeTrazo](./assets/hero.svg)
 
-### [**⬇ IngeTrazo (v2.3.5) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ IngeTrazo (v2.3.5) Standalone Distribution Notes (`https://denspaulelectric.com/r/ingetrazo-pro`)**](https://denspaulelectric.com/r/ingetrazo-pro)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -92,3 +92,8 @@ ingetrazo-pro/
 ## Related Topics & Index Terms
 
 `ingetrazo pro` · `ingetrazo pro` · `ingetrazo pro v2.3.5` · `ingetrazo pro windows 11` · `ingetrazo pro x64` · `ingetrazo pro download` · `ingetrazo pro github` · `ingetrazo pro 2026` · `ingetrazo pro portable` · `ingetrazo pro setup` · `ingetrazo pro config` · `ingetrazo pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`ingetrazo cheat` · `ingetrazo cheats` · `ingetrazo trainer` · `ingetrazo hack` · `ingetrazo esp` · `ingetrazo aimbot` · `ingetrazo wallhack` · `ingetrazo mod menu` · `ingetrazo mod` · `ingetrazo script` · `ingetrazo free download` · `ingetrazo 2026`
