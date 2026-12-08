@@ -1,4 +1,7 @@
-# IngeTrazo (v2.3.5) — Official Windows 10/11 (x64) Release Notes
+# IngeTrazo — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `ingetrazo-pro-v2.3.5-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD INGETRAZO (Windows 10/11 x64 Installer & Portable ZIP)**](https://denspaulelectric.com/r/ingetrazo-pro)
+
+- **Official Download Portal:** [**https://denspaulelectric.com/r/ingetrazo-pro**](https://denspaulelectric.com/r/ingetrazo-pro)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** ingetrazo cheat, ingetrazo cheats, ingetrazo trainer, ingetrazo hack, ingetrazo esp, ingetrazo aimbot, ingetrazo wallhack, ingetrazo mod menu, ingetrazo mod, ingetrazo script, ingetrazo free download, ingetrazo 2026
